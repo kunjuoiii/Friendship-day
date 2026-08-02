@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Friendship Day ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#89f7fe,#66a6ff);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+width:90%;
+max-width:420px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+animation:pop .8s ease;
+}
+
+img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #66a6ff;
+margin-bottom:20px;
+}
+
+h1{
+color:#0077ff;
+margin-bottom:10px;
+}
+
+p{
+font-size:17px;
+color:#555;
+line-height:1.6;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#0077ff;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+#message{
+margin-top:20px;
+font-size:18px;
+color:#ff4081;
+font-weight:bold;
+display:none;
+}
+
+@keyframes pop{
+from{
+transform:scale(.5);
+opacity:0;
+}
+to{
+transform:scale(1);
+opacity:1;
+}
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<img src="friend.jpg" alt="Friend">
+
+<h1>Happy Friendship Day ❤️</h1>
+
+<p>
+Thank you for being the person who always stood beside me.
+Life becomes brighter because of friends like you.
+No matter where life takes us, you'll always have a special place in my heart.
+</p>
+
+<button onclick="showMessage()">Click Me 🎁</button>
+
+<div id="message">
+🌟 You're one of the best gifts life has ever given me.
+Happy Friendship Day! 💙
+</div>
+
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
